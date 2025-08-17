@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+@import './darkMode.css';
+
+:root{
+  --main-color:#cece2b;
+  --sacondry-color:#3d464d;
+}
+
+body{
+  font-family: "Tajawal", sans-serif;
+  background-color: #eee !important;
+}
+
+.flex{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flex-col{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.btn-primary{
+  background: transparent !important;
+  border: 2px solid #fff !important ;
+  border-radius: 0 !important;
+  padding: 8px 16px !important;
+  transition: 0.3s ease !important;
+}
+.btn-primary:hover{
+  background-color: var(--main-color) !important;
+  color: var(--sacondry-color) !important;
+}

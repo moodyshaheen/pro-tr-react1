@@ -1,0 +1,538 @@
+/* ملف أنماط الدارك مود - متوافق مع Windows */
+
+/* متغيرات CSS للوضع الفاتح (الافتراضي) - لن يتم تطبيقها */
+/* :root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #e9ecef;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --text-muted: #6c757d;
+  --border-color: #dee2e6;
+  --card-bg: #ffffff;
+  --shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  --hover-bg: #f8f9fa;
+  --modal-bg: #ffffff;
+  --dropdown-bg: #ffffff;
+  --input-bg: #ffffff;
+  --table-bg: #ffffff;
+  --alert-bg: #f8f9fa;
+  --link-color: #0d6efd;
+  --link-hover-color: #0a58ca;
+  --success-color: #198754;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #0dcaf0;
+  --main-color: #cece2b;
+  --sacondry-color: #3d464d;
+} */
+
+/* متغيرات CSS للوضع الداكن - متوافق مع Windows */
+[data-theme="dark"] {
+  --bg-primary: #0f0f0f;
+  --bg-secondary: #1a1a1a;
+  --bg-tertiary: #2a2a2a;
+  --text-primary: #ffffff;
+  --text-secondary: #e0e0e0;
+  --text-muted: #b0b0b0;
+  --border-color: #555;
+  --card-bg: #2a2a2a;
+  --shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.5);
+  --hover-bg: #3a3a3a;
+  --modal-bg: #2a2a2a;
+  --dropdown-bg: #2a2a2a;
+  --input-bg: #3a3a3a;
+  --table-bg: #2a2a2a;
+  --alert-bg: #3a3a3a;
+  --link-color: #4fc3f7;
+  --link-hover-color: #81d4fa;
+  --success-color: #66bb6a;
+  --danger-color: #ef5350;
+  --warning-color: #ffb74d;
+  --info-color: #42a5f5;
+  --main-color: #ffeb3b;
+  --sacondry-color: #424242;
+}
+
+/* تطبيق الانتقالات السلسة - فقط في وضع الدارك */
+[data-theme="dark"] * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* أنماط الجسم - فقط في وضع الدارك */
+[data-theme="dark"] body {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-primary);
+}
+
+/* أنماط خاصة بالعناصر المطلوبة - فقط في وضع الدارك */
+[data-theme="dark"] .btn-primary {
+  background: linear-gradient(135deg, #ffeb3b, #fff176) !important;
+  border: 3px solid #ffeb3b !important;
+  border-radius: 12px !important;
+  padding: 12px 24px !important;
+  transition: all 0.3s ease !important;
+  color: #212121 !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  box-shadow: 0 6px 20px rgba(255, 235, 59, 0.4) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1) !important;
+}
+
+[data-theme="dark"] .btn-primary:hover {
+  background: linear-gradient(135deg, #fff176, #ffeb3b) !important;
+  transform: translateY(-3px) !important;
+  box-shadow: 0 8px 25px rgba(255, 235, 59, 0.6) !important;
+  border-color: #fff176 !important;
+}
+
+[data-theme="dark"] .bg-white {
+  background: linear-gradient(135deg, #424242, #616161) !important;
+  color: #ffffff !important;
+  border: 2px solid #757575 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+  padding: 16px !important;
+}
+
+[data-theme="dark"] .btn-outline-dark {
+  color: #000 !important;
+  border: 3px solid #000 !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  padding: 10px 20px !important;
+  transition: all 0.3s ease !important;
+  font-weight: 600 !important;
+  font-size: 15px !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+[data-theme="dark"] .btn-outline-dark:hover {
+  background: linear-gradient(135deg, #00000088, #00000057) !important;
+  color: #212121 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.9) !important;
+  border-color: #f5f5f5 !important;
+}
+
+[data-theme="dark"] .btn-dark {
+  background: linear-gradient(135deg, #424242, #616161) !important;
+  color: #ffffff !important;
+  border: 3px solid #757575 !important;
+  border-radius: 8px !important;
+  padding: 10px 20px !important;
+  transition: all 0.3s ease !important;
+  font-weight: 600 !important;
+  font-size: 15px !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+[data-theme="dark"] .btn-dark:hover {
+  background: linear-gradient(135deg, #616161, #757575) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4) !important;
+  border-color: #9e9e9e !important;
+}
+
+/* أنماط البطاقات - فقط في وضع الدارك */
+[data-theme="dark"] .card {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .card:hover {
+  box-shadow: var(--shadow) !important;
+  transform: translateY(-2px);
+}
+
+/* أنماط Navbar - فقط في وضع الدارك */
+[data-theme="dark"] .navbar {
+  background-color: var(--bg-primary) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+[data-theme="dark"] .navbar-brand {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .navbar-nav .nav-link {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .navbar-nav .nav-link:hover {
+  color: var(--main-color) !important;
+}
+
+[data-theme="dark"] .navbar-toggler {
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.75)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* أنماط النماذج - فقط في وضع الدارك */
+[data-theme="dark"] .form-control {
+  background-color: var(--input-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .form-control:focus {
+  background-color: var(--bg-tertiary) !important;
+  border-color: var(--main-color) !important;
+  box-shadow: 0 0 0 0.2rem rgba(206, 206, 43, 0.25) !important;
+}
+
+[data-theme="dark"] .form-label {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .form-text {
+  color: var(--text-secondary) !important;
+}
+
+/* أنماط الأزرار - فقط في وضع الدارك */
+[data-theme="dark"] .btn {
+  transition: all 0.3s ease;
+}
+
+[data-theme="dark"] .btn-secondary {
+  background-color: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .btn-secondary:hover {
+  background-color: var(--hover-bg) !important;
+  border-color: var(--main-color) !important;
+}
+
+/* أنماط Dropdown - فقط في وضع الدارك */
+[data-theme="dark"] .dropdown-menu {
+  background-color: var(--dropdown-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .dropdown-item {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .dropdown-item:hover {
+  background-color: var(--hover-bg) !important;
+  color: var(--text-primary) !important;
+}
+
+/* أنماط Modal - فقط في وضع الدارك */
+[data-theme="dark"] .modal-content {
+  background-color: var(--modal-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .modal-header {
+  border-bottom-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .modal-footer {
+  border-top-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .modal-title {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .modal-body p {
+  color: var(--text-primary) !important;
+}
+
+/* أنماط الجداول - فقط في وضع الدارك */
+[data-theme="dark"] .table {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .table th,
+[data-theme="dark"] .table td {
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) > td {
+  background-color: var(--bg-tertiary) !important;
+}
+
+/* أنماط التنبيهات - فقط في وضع الدارك */
+[data-theme="dark"] .alert {
+  background-color: var(--alert-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* أنماط القوائم - فقط في وضع الدارك */
+[data-theme="dark"] .list-group-item {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* أنماط Pagination - فقط في وضع الدارك */
+[data-theme="dark"] .page-link {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .page-link:hover {
+  background-color: var(--hover-bg) !important;
+  border-color: var(--main-color) !important;
+}
+
+[data-theme="dark"] .page-item.active .page-link {
+  background-color: var(--main-color) !important;
+  border-color: var(--main-color) !important;
+}
+
+/* أنماط Badge - فقط في وضع الدارك */
+[data-theme="dark"] .badge {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* أنماط Progress - فقط في وضع الدارك */
+[data-theme="dark"] .progress {
+  background-color: var(--bg-tertiary) !important;
+}
+
+/* أنماط Tooltip - فقط في وضع الدارك */
+[data-theme="dark"] .tooltip-inner {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* أنماط Popover - فقط في وضع الدارك */
+[data-theme="dark"] .popover {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .popover-header {
+  background-color: var(--bg-tertiary) !important;
+  border-bottom-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .popover-body {
+  color: var(--text-primary) !important;
+}
+
+/* أنماط Accordion - فقط في وضع الدارك */
+[data-theme="dark"] .accordion-item {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .accordion-button {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .accordion-button:not(.collapsed) {
+  background-color: var(--hover-bg) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .accordion-button::after {
+  filter: invert(1);
+}
+
+/* أنماط Breadcrumb - فقط في وضع الدارك */
+[data-theme="dark"] .breadcrumb-item + .breadcrumb-item::before {
+  color: var(--text-secondary) !important;
+}
+
+/* أنماط Input Group - فقط في وضع الدارك */
+[data-theme="dark"] .input-group-text {
+  background-color: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* أنماط Spinner - فقط في وضع الدارك */
+[data-theme="dark"] .spinner-border {
+  border-color: var(--main-color) !important;
+  border-right-color: transparent !important;
+}
+
+/* أنماط Placeholder - فقط في وضع الدارك */
+[data-theme="dark"] ::placeholder {
+  color: var(--text-muted) !important;
+  opacity: 0.7;
+}
+
+/* أنماط Selection - فقط في وضع الدارك */
+[data-theme="dark"] ::selection {
+  background-color: var(--main-color) !important;
+  color: var(--sacondry-color) !important;
+}
+
+/* أنماط Scrollbar - فقط في وضع الدارك */
+[data-theme="dark"] ::-webkit-scrollbar {
+  width: 8px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: var(--main-color);
+  border-radius: 4px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--sacondry-color);
+}
+
+/* أنماط الروابط - فقط في وضع الدارك */
+[data-theme="dark"] a {
+  color: var(--link-color) !important;
+}
+
+[data-theme="dark"] a:hover {
+  color: var(--link-hover-color) !important;
+}
+
+/* أنماط النصوص المهمة - فقط في وضع الدارك */
+[data-theme="dark"] .text-muted {
+  color: var(--text-muted) !important;
+}
+
+[data-theme="dark"] .text-secondary {
+  color: var(--text-secondary) !important;
+}
+
+/* أنماط الألوان المخصصة - فقط في وضع الدارك */
+[data-theme="dark"] .text-success {
+  color: var(--success-color) !important;
+}
+
+[data-theme="dark"] .text-danger {
+  color: var(--danger-color) !important;
+}
+
+[data-theme="dark"] .text-warning {
+  color: var(--warning-color) !important;
+}
+
+[data-theme="dark"] .text-info {
+  color: var(--info-color) !important;
+}
+
+/* أنماط الخلفيات - فقط في وضع الدارك */
+[data-theme="dark"] .bg-light {
+  background-color: var(--bg-secondary) !important;
+}
+
+[data-theme="dark"] .bg-dark {
+  background-color: var(--bg-primary) !important;
+}
+
+/* أنماط الحدود - فقط في وضع الدارك */
+[data-theme="dark"] .border {
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .border-top {
+  border-top-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .border-bottom {
+  border-bottom-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .border-start {
+  border-left-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .border-end {
+  border-right-color: var(--border-color) !important;
+}
+
+/* أنماط خاصة بالصفحات - فقط في وضع الدارك */
+[data-theme="dark"] .Home, [data-theme="dark"] .Shop, [data-theme="dark"] .FakeStore, [data-theme="dark"] .DummyStore, [data-theme="dark"] .Cart, [data-theme="dark"] .Orders, [data-theme="dark"] .Profile, [data-theme="dark"] .About, [data-theme="dark"] .Contact {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* أنماط مكون اختبار الثيم - فقط في وضع الدارك */
+[data-theme="dark"] .theme-test-container {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .theme-test-loading {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-primary);
+}
+
+/* أنماط للشاشات الصغيرة - فقط في وضع الدارك */
+@media (max-width: 768px) {
+  [data-theme="dark"] .navbar-toggler-icon {
+    filter: invert(1);
+  }
+}
+
+/* دعم تلقائي لإعدادات Windows - فقط في وضع الدارك */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-tertiary: #404040;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+    --text-muted: #8a8a8a;
+    --border-color: #404040;
+    --card-bg: #2d2d2d;
+    --shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.3);
+    --hover-bg: #404040;
+    --modal-bg: #2d2d2d;
+    --dropdown-bg: #2d2d2d;
+    --input-bg: #404040;
+    --table-bg: #2d2d2d;
+    --alert-bg: #404040;
+    --link-color: #66b3ff;
+    --link-hover-color: #99ccff;
+    --success-color: #4ade80;
+    --danger-color: #f87171;
+    --warning-color: #fbbf24;
+    --info-color: #22d3ee;
+  }
+}
+
+/* إزالة دعم تلقائي للوضع الفاتح - لن يتم تطبيق أي متغيرات في الوضع العادي */
+/* @media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-tertiary: #e9ecef;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --text-muted: #6c757d;
+    --border-color: #dee2e6;
+    --card-bg: #ffffff;
+    --shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --hover-bg: #f8f9fa;
+    --modal-bg: #ffffff;
+    --dropdown-bg: #ffffff;
+    --input-bg: #ffffff;
+    --table-bg: #ffffff;
+    --alert-bg: #f8f9fa;
+    --link-color: #0d6efd;
+    --link-hover-color: #0a58ca;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+  }
+} */

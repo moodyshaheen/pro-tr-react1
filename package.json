@@ -1,0 +1,51 @@
+{
+  "name": "pro-trining",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "start": "json-server --watch server/db.json",
+    "deploy": "npm run build && npx surge dist"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.1",
+    "@popperjs/core": "^2.11.8",
+    "axios": "^1.11.0",
+    "bootstrap": "^5.3.7",
+    "firebase": "^12.1.0",
+    "generate-react-cli": "^8.4.9",
+    "json-server": "^0.17.4",
+    "lottie-react": "^2.4.1",
+    "react": "^19.1.0",
+    "react-bootstrap": "^2.10.10",
+    "react-content-loader": "^7.1.1",
+    "react-dom": "^19.1.0",
+    "react-hook-form": "^7.62.0",
+    "react-hot-toast": "^2.5.2",
+    "react-icons": "^5.5.0",
+    "react-paginate": "^8.3.0",
+    "react-router-dom": "^7.7.1",
+    "react-toastify": "^11.0.5",
+    "sweetalert2": "^11.22.2",
+    "sweetalert2-react-content": "^5.1.0",
+    "swiper": "^11.2.10",
+    "zod": "^4.0.14"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "eslint": "^9.30.1",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "gh-pages": "^6.3.0",
+    "globals": "^16.3.0",
+    "terser": "^5.43.1",
+    "vite": "^7.0.4"
+  }
+}

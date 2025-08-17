@@ -1,0 +1,41 @@
+.Navpar nav{
+    background: var(--sacondry-color);
+    color: #fff;
+}
+.navbar-brand,.nav-link{
+    color: #fff !important;
+}
+.navbar-nav .Navpar .dropdown-menu{
+    background-color: var(--main-color);
+}
+.Navpar .icon{
+    color: var(--main-color);
+}
+
+.authHendler{
+    display: flex;
+    gap: 13px;
+    border: 2px solid #fff;
+    padding: 10px 10px;
+}
+
+.authHendler a{
+    text-decoration: none;
+    color: #fff;
+    position: relative;
+    transition: 0.3s ease;
+}
+.authHendler a:first-child::after{
+    content: '';
+    width: 2px;
+    position: absolute;
+    background-color: #fff;
+    height: 100%;
+    top: 0;
+    right: -7px;
+
+}
+.authHendler a:hover{
+    color: var(--main-color);
+}
+ 

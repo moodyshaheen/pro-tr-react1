@@ -1,0 +1,39 @@
+.jj{
+    background-color: #fff !important;
+}
+.container.jj {
+  background-color: #fff;
+  color: #000;
+  /* border, padding, margin كما هي */
+}
+
+/* الأزرار */
+.btn-dark {
+  background-color: #343a40;
+  color: #fff;
+}
+
+/* وضع داكن */
+@media (prefers-color-scheme: dark) {
+  .container.jj {
+    background-color: #121212;
+    color: #eee;
+    border-color: #333;
+  }
+
+  .btn-outline-dark {
+    color: #ddd;
+    border-color: #555;
+  }
+
+  .btn-outline-dark:hover {
+    background-color: #444;
+    border-color: #777;
+    color: #fff;
+  }
+
+  .btn-dark {
+    background-color: #bb86fc;
+    color: #121212;
+  }
+}

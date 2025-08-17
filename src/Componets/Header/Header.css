@@ -1,0 +1,74 @@
+.Header .sliderr {
+
+}
+.Header .sliderr .men,
+.Header .sliderr .woman,
+.Header .sliderr .kids{
+    height: 50vh;
+    color: #fff;
+    padding: 0 30px;
+
+}
+.Header .sliderr .men{
+    background: linear-gradient(to left , rgb(0,0,0,0.5),rgb(0,0,0,0.5)),url(../../assets/imges/carousel-1-B1coVWNc-B1coVWNc.jpg);
+}
+.Header .sliderr .woman{
+    background: linear-gradient(to left , rgb(0,0,0,0.5),rgb(0,0,0,0.5)),url(../../assets/imges/carousel-2--2x9VnkY--2x9VnkY.jpg);
+}
+.Header .sliderr .kids{
+    background: linear-gradient(to left , rgb(0,0,0,0.5),rgb(0,0,0,0.5)),url(../../assets/imges/carousel-3-CkLdEAwA-CkLdEAwA.jpg);
+}
+
+.Header .sliderr > div .data{
+text-align: center;
+}
+
+.offers{
+    height: 50vh;
+    gap: 20px;
+}
+.offers > div{
+    height: calc((100% - 20px) / 2);
+    color: #fff;
+}
+.offers .offer-1{
+    background: url(../../assets/imges/offer-1-DP1lQ_lP-DP1lQ_lP.jpg);
+    background-size: cover;
+}
+.offers .offer-2{
+    background: url(../../assets/imges/offer-2-Cly2vTNH-Cly2vTNH.jpg);
+    background-size: cover;
+}
+.Header {
+  background-color: #fff;
+  color: #000;
+  /* ... أي ستايلات تانية خاصة بالهيدر ... */
+}
+
+.Header .men, .Header .woman, .Header .kids {
+  /* مثال: خلفيات خاصة بكل قسم */
+  background-color: #f5f5f5;
+}
+
+/* وضع داكن */
+@media (prefers-color-scheme: dark) {
+  .Header {
+    background-color: #121212;
+    color: #eee;
+  }
+
+  .Header .men, .Header .woman, .Header .kids {
+    background-color: #222;
+  }
+
+  .btn-primary {
+    background-color: #bb86fc;
+    border-color: #bb86fc;
+    color: #121212;
+  }
+
+  .btn-primary:hover {
+    background-color: #9b68f9;
+    border-color: #9b68f9;
+  }
+}
